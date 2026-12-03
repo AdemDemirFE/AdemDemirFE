@@ -122,8 +122,8 @@ flowchart TB
 
 ### 💻 Most Used Languages
 
-- **TypeScript** `27.6%` `██████░░░░░░░░░░░░░░`
-- **Python** `23.9%` `█████░░░░░░░░░░░░░░░`
+- **TypeScript** `27.5%` `█████░░░░░░░░░░░░░░░`
+- **Python** `24.1%` `█████░░░░░░░░░░░░░░░`
 - **Java** `22.1%` `████░░░░░░░░░░░░░░░░`
 - **JavaScript** `5.8%` `█░░░░░░░░░░░░░░░░░░░`
 - **Go** `5.1%` `█░░░░░░░░░░░░░░░░░░░`
@@ -146,7 +146,7 @@ flowchart TB
 - `22 Nov` `███████░░░░░░░░░░░░░` **264** contributions
 - `29 Nov` `██░░░░░░░░░░░░░░░░░░` **78** contributions
 
-_Last updated: 02 Dec 2026 02:42 UTC_
+_Last updated: 03 Dec 2026 07:30 UTC_
 
 <!-- PROFILE_METRICS:END -->
 
