@@ -109,7 +109,7 @@ flowchart TB
 
 | Metric | Value |
 |---|---:|
-| ⭐ Stars received | **5** |
+| ⭐ Stars received | **6** |
 | 🍴 Forks | **0** |
 | 📦 Public repositories | **120** |
 | 📝 Commits | **51** |
@@ -122,14 +122,14 @@ flowchart TB
 
 ### 💻 Most Used Languages
 
-- **TypeScript** `27.5%` `█████░░░░░░░░░░░░░░░`
-- **Python** `24.1%` `█████░░░░░░░░░░░░░░░`
-- **Java** `22.1%` `████░░░░░░░░░░░░░░░░`
+- **TypeScript** `27.4%` `█████░░░░░░░░░░░░░░░`
+- **Python** `24.3%` `█████░░░░░░░░░░░░░░░`
+- **Java** `22.0%` `████░░░░░░░░░░░░░░░░`
 - **JavaScript** `5.8%` `█░░░░░░░░░░░░░░░░░░░`
 - **Go** `5.1%` `█░░░░░░░░░░░░░░░░░░░`
 - **C** `3.8%` `█░░░░░░░░░░░░░░░░░░░`
 - **PHP** `3.5%` `█░░░░░░░░░░░░░░░░░░░`
-- **HTML** `2.3%` `█░░░░░░░░░░░░░░░░░░░`
+- **HTML** `2.2%` `█░░░░░░░░░░░░░░░░░░░`
 
 ### 📅 Recent Contribution Activity
 
@@ -146,7 +146,7 @@ flowchart TB
 - `29 Nov` `██░░░░░░░░░░░░░░░░░░` **78** contributions
 - `06 Dec` `░░░░░░░░░░░░░░░░░░░░` **0** contributions
 
-_Last updated: 10 Dec 2026 22:53 UTC_
+_Last updated: 11 Dec 2026 15:12 UTC_
 
 <!-- PROFILE_METRICS:END -->
 
