@@ -112,13 +112,13 @@ flowchart TB
 | ⭐ Stars received | **6** |
 | 🍴 Forks | **0** |
 | 📦 Public repositories | **120** |
-| 📝 Commits | **51** |
-| 🔀 Pull requests | **44** |
+| 📝 Commits | **50** |
+| 🔀 Pull requests | **43** |
 | 🐛 Issues | **4** |
 | 👀 PR reviews | **32** |
-| 🔥 Current contribution streak | **0 days** |
+| 🔥 Current contribution streak | **3 days** |
 | 🏆 Longest contribution streak | **61 days** |
-| 📈 Contributions in current period | **4 661** |
+| 📈 Contributions in current period | **4 684** |
 
 ### 💻 Most Used Languages
 
@@ -143,10 +143,10 @@ flowchart TB
 - `15 Nov` `███████████████████░` **662** contributions
 - `22 Nov` `███████░░░░░░░░░░░░░` **264** contributions
 - `29 Nov` `██░░░░░░░░░░░░░░░░░░` **78** contributions
-- `06 Dec` `░░░░░░░░░░░░░░░░░░░░` **0** contributions
-- `13 Dec` `░░░░░░░░░░░░░░░░░░░░` **0** contributions
+- `06 Dec` `█░░░░░░░░░░░░░░░░░░░` **6** contributions
+- `13 Dec` `█░░░░░░░░░░░░░░░░░░░` **21** contributions
 
-_Last updated: 13 Dec 2026 21:44 UTC_
+_Last updated: 14 Dec 2026 14:15 UTC_
 
 <!-- PROFILE_METRICS:END -->
 
