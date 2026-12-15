@@ -116,18 +116,18 @@ flowchart TB
 | 🔀 Pull requests | **43** |
 | 🐛 Issues | **4** |
 | 👀 PR reviews | **32** |
-| 🔥 Current contribution streak | **3 days** |
+| 🔥 Current contribution streak | **4 days** |
 | 🏆 Longest contribution streak | **61 days** |
-| 📈 Contributions in current period | **4 684** |
+| 📈 Contributions in current period | **4 706** |
 
 ### 💻 Most Used Languages
 
-- **TypeScript** `27.4%` `█████░░░░░░░░░░░░░░░`
-- **Python** `24.3%` `█████░░░░░░░░░░░░░░░`
-- **Java** `22.0%` `████░░░░░░░░░░░░░░░░`
+- **TypeScript** `27.3%` `█████░░░░░░░░░░░░░░░`
+- **Python** `24.5%` `█████░░░░░░░░░░░░░░░`
+- **Java** `21.9%` `████░░░░░░░░░░░░░░░░`
 - **JavaScript** `5.8%` `█░░░░░░░░░░░░░░░░░░░`
 - **Go** `5.1%` `█░░░░░░░░░░░░░░░░░░░`
-- **C** `3.8%` `█░░░░░░░░░░░░░░░░░░░`
+- **C** `3.7%` `█░░░░░░░░░░░░░░░░░░░`
 - **PHP** `3.5%` `█░░░░░░░░░░░░░░░░░░░`
 - **HTML** `2.2%` `█░░░░░░░░░░░░░░░░░░░`
 
@@ -144,9 +144,9 @@ flowchart TB
 - `22 Nov` `███████░░░░░░░░░░░░░` **264** contributions
 - `29 Nov` `██░░░░░░░░░░░░░░░░░░` **78** contributions
 - `06 Dec` `█░░░░░░░░░░░░░░░░░░░` **6** contributions
-- `13 Dec` `█░░░░░░░░░░░░░░░░░░░` **21** contributions
+- `13 Dec` `█░░░░░░░░░░░░░░░░░░░` **44** contributions
 
-_Last updated: 14 Dec 2026 14:15 UTC_
+_Last updated: 15 Dec 2026 13:59 UTC_
 
 <!-- PROFILE_METRICS:END -->
 
